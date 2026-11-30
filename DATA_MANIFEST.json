@@ -1,0 +1,27 @@
+{
+  "workload_files": {
+    "diagnostic_inputs.json": "df9313ea3175c22f48027921a7310d79b56db0efb7abd652745114a81337d11e",
+    "zero_inputs.json": "d6cda241ef14c046f2a93fb053415ea22f25e7d069faef9a136d323f26004b21",
+    "public.json": "146c10baa3ebb9589a8ce7792465410631bdf988e9b1638822107aa4ddee21e8"
+  },
+  "answer_format_sha256": {
+    "original": "627815778326e9ccb05747a72c3e4027ada08bc8ed887db01c66fefd14aa1cd5",
+    "integer": "d7a3ac65d5994f658a1700898ec3db2f2b7b01389c01ea447105e2aa768c704d",
+    "direct_budget": "d7a3ac65d5994f658a1700898ec3db2f2b7b01389c01ea447105e2aa768c704d",
+    "scratch": "e7f46e2799b168a8d1cc7a8257dc025fd90bd434283bfa47f7f550a00c520978",
+    "final": "6d15dd59e1300a1a97c2eddadf601f108f4067398e448b6c319fd407d89f3000",
+    "warmup": "7cf239ad328b37f28ff7074a4472d15b1222f429c9243bc9c3ffc42b366b9fc2"
+  },
+  "runtime_sources": {
+    "e5/study/design_e5.py": "aed29bfca10d71a25cf733b35fa081f053b60376bb3ee25b7e3c5113991a4189",
+    "e5/study/engine_e5.py": "b2a6f27f8c30f70787679754d4d50183d1c98da413f9e9fd0f3cf3caf8f8402c",
+    "e5/study/outputs.py": "ee84b5e8deffc8c24caf7aaf4aae17f96706e4c1269550dcab5091e131d47eee",
+    "study/design.py": "5405ae29957bc58af3838dd537ecedabacbdd1613a51dacef06f76212658a5bb",
+    "study/gpu_benchmark.py": "f0de15d3fbf2774a1aabc34935af813d332de04be67eb2814aaf24feb4828396",
+    "study/gpu_diagnostic.py": "c9bb31c898c1ea91379df513d93ecd8220d42c4a1adf22fef5ad88164f3db50a",
+    "study/runtime.py": "16b5d7c6da1a5d1ca409a23d57b21f80be1a4d4205490550c489f3d8263a9553",
+    "study/score.py": "2729065d381e26b5d2b230d1b2d277b9564a54456129d52e2e88e27857c3e63f",
+    "study/serving.py": "7e5952ab128124c5f6a30b8af8a5d37a4cb449d13fabb52aedab6ac6bfdeca20"
+  },
+  "gsm8k_revision": "740312add88f781978c0658806c59bc2815b9866"
+}

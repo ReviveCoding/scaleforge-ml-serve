@@ -1,0 +1,3161 @@
+{
+  "assertions": {
+    "ACL_rejections": 136,
+    "cancel_controls": 136,
+    "complete_windows": 136,
+    "normal_request_decisions": 2176
+  },
+  "totals": {
+    "cpu/structured/compact": {
+      "normal": 128,
+      "partial_evaluable": 3,
+      "evaluated_outputs": 16,
+      "first_observed": 16,
+      "capacity": 66,
+      "timeout": 49,
+      "completed": 13,
+      "correct": 12,
+      "seeds": 8
+    },
+    "cpu/structured/full": {
+      "normal": 128,
+      "partial_evaluable": 1,
+      "evaluated_outputs": 11,
+      "first_observed": 11,
+      "capacity": 65,
+      "timeout": 53,
+      "completed": 10,
+      "correct": 10,
+      "seeds": 8
+    },
+    "cpu/structured/opt_compact": {
+      "normal": 128,
+      "completed": 23,
+      "correct": 20,
+      "evaluated_outputs": 30,
+      "first_observed": 30,
+      "capacity": 57,
+      "timeout": 48,
+      "partial_evaluable": 7,
+      "first": 4,
+      "finish_mismatch": 1,
+      "final": 4,
+      "long_final": 2,
+      "good": 2,
+      "strict": 2,
+      "seeds": 8
+    },
+    "cpu/structured/opt_full": {
+      "normal": 128,
+      "partial_evaluable": 3,
+      "evaluated_outputs": 22,
+      "first_observed": 22,
+      "capacity": 59,
+      "timeout": 50,
+      "completed": 19,
+      "correct": 18,
+      "first": 2,
+      "final": 2,
+      "good": 1,
+      "strict": 1,
+      "seeds": 8
+    },
+    "gpu/mix2_cap24/chunk_verify": {
+      "normal": 64,
+      "completed": 24,
+      "correct": 9,
+      "first": 3,
+      "partial_evaluable": 9,
+      "evaluated_outputs": 33,
+      "first_observed": 33,
+      "capacity": 22,
+      "timeout": 18,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 10,
+      "final": 1,
+      "good": 1,
+      "strict": 1,
+      "seeds": 4
+    },
+    "gpu/mix2_cap24/early_verify": {
+      "normal": 64,
+      "completed": 21,
+      "first": 5,
+      "partial_evaluable": 9,
+      "evaluated_outputs": 30,
+      "first_observed": 30,
+      "capacity": 22,
+      "timeout": 21,
+      "realigned_calls": 6,
+      "guard_fallbacks": 2,
+      "verify_calls": 12,
+      "donations": 2,
+      "correct": 7,
+      "final": 2,
+      "long_final": 1,
+      "good": 1,
+      "strict": 1,
+      "seeds": 4
+    },
+    "gpu/mix2_cap24/exact_scalar": {
+      "normal": 64,
+      "completed": 23,
+      "first": 5,
+      "partial_evaluable": 10,
+      "evaluated_outputs": 33,
+      "first_observed": 33,
+      "capacity": 22,
+      "timeout": 19,
+      "guard_fallbacks": 1,
+      "correct": 8,
+      "final": 1,
+      "good": 1,
+      "strict": 1,
+      "seeds": 4
+    },
+    "gpu/mix2_cap24/guard_verify": {
+      "normal": 64,
+      "completed": 21,
+      "first": 5,
+      "partial_evaluable": 5,
+      "evaluated_outputs": 26,
+      "first_observed": 26,
+      "capacity": 23,
+      "timeout": 20,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 12,
+      "correct": 10,
+      "final": 3,
+      "long_final": 1,
+      "good": 1,
+      "strict": 1,
+      "seeds": 4
+    },
+    "gpu/mix2_cap6/chunk_verify": {
+      "normal": 64,
+      "completed": 33,
+      "correct": 10,
+      "first": 7,
+      "partial_evaluable": 11,
+      "evaluated_outputs": 44,
+      "first_observed": 44,
+      "capacity": 16,
+      "timeout": 15,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 8,
+      "final": 4,
+      "long_final": 2,
+      "good": 2,
+      "strict": 2,
+      "seeds": 4
+    },
+    "gpu/mix2_cap6/early_verify": {
+      "normal": 64,
+      "completed": 37,
+      "correct": 14,
+      "evaluated_outputs": 41,
+      "first_observed": 41,
+      "capacity": 18,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 8,
+      "donations": 2,
+      "first": 4,
+      "partial_evaluable": 4,
+      "timeout": 9,
+      "final": 3,
+      "long_final": 1,
+      "good": 1,
+      "strict": 1,
+      "seeds": 4
+    },
+    "gpu/mix2_cap6/exact_scalar": {
+      "normal": 64,
+      "first": 6,
+      "partial_evaluable": 6,
+      "evaluated_outputs": 27,
+      "first_observed": 27,
+      "capacity": 24,
+      "timeout": 19,
+      "guard_fallbacks": 1,
+      "completed": 21,
+      "correct": 8,
+      "final": 1,
+      "good": 1,
+      "strict": 1,
+      "seeds": 4
+    },
+    "gpu/mix2_cap6/guard_verify": {
+      "normal": 64,
+      "completed": 43,
+      "correct": 14,
+      "first": 8,
+      "partial_evaluable": 6,
+      "evaluated_outputs": 49,
+      "first_observed": 49,
+      "capacity": 15,
+      "timeout": 6,
+      "realigned_calls": 6,
+      "guard_fallbacks": 2,
+      "verify_calls": 10,
+      "final": 4,
+      "long_final": 2,
+      "good": 3,
+      "strict": 3,
+      "seeds": 4
+    },
+    "gpu/mix6_cap24/chunk_verify": {
+      "normal": 64,
+      "completed": 15,
+      "correct": 12,
+      "partial_evaluable": 6,
+      "evaluated_outputs": 21,
+      "first_observed": 21,
+      "capacity": 25,
+      "timeout": 24,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 19,
+      "first": 3,
+      "final": 3,
+      "good": 2,
+      "strict": 2,
+      "seeds": 4
+    },
+    "gpu/mix6_cap24/early_verify": {
+      "normal": 64,
+      "completed": 18,
+      "partial_evaluable": 5,
+      "evaluated_outputs": 23,
+      "first_observed": 23,
+      "capacity": 23,
+      "timeout": 23,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 16,
+      "correct": 14,
+      "first": 3,
+      "final": 4,
+      "long_final": 1,
+      "good": 2,
+      "strict": 2,
+      "donations": 1,
+      "seeds": 4
+    },
+    "gpu/mix6_cap24/exact_scalar": {
+      "normal": 64,
+      "completed": 13,
+      "evaluated_outputs": 20,
+      "first_observed": 20,
+      "capacity": 28,
+      "timeout": 23,
+      "guard_fallbacks": 1,
+      "correct": 9,
+      "first": 4,
+      "partial_evaluable": 7,
+      "final": 2,
+      "good": 1,
+      "strict": 1,
+      "seeds": 4
+    },
+    "gpu/mix6_cap24/guard_verify": {
+      "normal": 64,
+      "completed": 29,
+      "first": 7,
+      "evaluated_outputs": 30,
+      "first_observed": 30,
+      "capacity": 18,
+      "timeout": 17,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 31,
+      "correct": 22,
+      "final": 7,
+      "long_final": 2,
+      "good": 4,
+      "strict": 4,
+      "partial_evaluable": 1,
+      "seeds": 4
+    },
+    "gpu/mix6_cap6/chunk_verify": {
+      "normal": 64,
+      "completed": 43,
+      "correct": 29,
+      "first": 6,
+      "partial_evaluable": 2,
+      "evaluated_outputs": 45,
+      "first_observed": 45,
+      "capacity": 15,
+      "timeout": 6,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 33,
+      "final": 8,
+      "long_final": 2,
+      "good": 4,
+      "strict": 4,
+      "seeds": 4
+    },
+    "gpu/mix6_cap6/early_verify": {
+      "normal": 64,
+      "completed": 36,
+      "correct": 27,
+      "partial_evaluable": 1,
+      "evaluated_outputs": 37,
+      "first_observed": 37,
+      "capacity": 19,
+      "timeout": 9,
+      "realigned_calls": 3,
+      "guard_fallbacks": 1,
+      "verify_calls": 28,
+      "donations": 5,
+      "first": 3,
+      "final": 3,
+      "long_final": 1,
+      "good": 2,
+      "strict": 2,
+      "seeds": 4
+    },
+    "gpu/mix6_cap6/exact_scalar": {
+      "normal": 64,
+      "completed": 34,
+      "correct": 24,
+      "first": 5,
+      "partial_evaluable": 7,
+      "evaluated_outputs": 41,
+      "first_observed": 41,
+      "capacity": 18,
+      "timeout": 12,
+      "guard_fallbacks": 1,
+      "final": 4,
+      "long_final": 1,
+      "good": 3,
+      "strict": 3,
+      "seeds": 4
+    },
+    "gpu/mix6_cap6/guard_verify": {
+      "normal": 64,
+      "completed": 47,
+      "correct": 34,
+      "first": 5,
+      "evaluated_outputs": 49,
+      "first_observed": 49,
+      "capacity": 15,
+      "realigned_calls": 6,
+      "guard_fallbacks": 2,
+      "verify_calls": 34,
+      "final": 7,
+      "long_final": 2,
+      "good": 4,
+      "strict": 4,
+      "partial_evaluable": 2,
+      "timeout": 2,
+      "seeds": 4
+    },
+    "gpu/structured/chunk_verify": {
+      "normal": 128,
+      "completed": 104,
+      "correct": 92,
+      "first": 17,
+      "evaluated_outputs": 105,
+      "first_observed": 105,
+      "capacity": 19,
+      "realigned_calls": 1,
+      "guard_fallbacks": 3,
+      "verify_calls": 106,
+      "final": 36,
+      "long_final": 17,
+      "good": 14,
+      "strict": 14,
+      "partial_evaluable": 1,
+      "timeout": 5,
+      "seeds": 8
+    },
+    "gpu/structured/e6_fcfs": {
+      "normal": 128,
+      "completed": 75,
+      "correct": 65,
+      "first": 16,
+      "evaluated_outputs": 83,
+      "first_observed": 83,
+      "capacity": 31,
+      "final": 15,
+      "good": 11,
+      "strict": 11,
+      "long_final": 6,
+      "partial_evaluable": 8,
+      "timeout": 22,
+      "seeds": 8
+    },
+    "gpu/structured/early_verify": {
+      "normal": 128,
+      "completed": 100,
+      "correct": 88,
+      "first": 17,
+      "final": 30,
+      "long_final": 13,
+      "evaluated_outputs": 100,
+      "first_observed": 100,
+      "capacity": 22,
+      "realigned_calls": 1,
+      "guard_fallbacks": 3,
+      "verify_calls": 105,
+      "donations": 22,
+      "good": 15,
+      "strict": 15,
+      "timeout": 6,
+      "seeds": 8
+    },
+    "gpu/structured/exact_scalar": {
+      "normal": 128,
+      "completed": 70,
+      "correct": 60,
+      "first": 17,
+      "partial_evaluable": 13,
+      "evaluated_outputs": 83,
+      "first_observed": 83,
+      "capacity": 32,
+      "timeout": 26,
+      "guard_fallbacks": 4,
+      "final": 16,
+      "good": 12,
+      "strict": 12,
+      "long_final": 6,
+      "seeds": 8
+    },
+    "gpu/structured/guard_verify": {
+      "normal": 128,
+      "completed": 100,
+      "correct": 88,
+      "first": 38,
+      "evaluated_outputs": 103,
+      "first_observed": 103,
+      "capacity": 19,
+      "realigned_calls": 1,
+      "guard_fallbacks": 3,
+      "verify_calls": 110,
+      "final": 43,
+      "long_final": 20,
+      "good": 31,
+      "strict": 31,
+      "partial_evaluable": 3,
+      "timeout": 9,
+      "seeds": 8
+    }
+  },
+  "comparisons": {
+    "cpu/structured/opt_full-full": {
+      "n": 8,
+      "won": 1,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.125,
+          "low": 0.0,
+          "high": 0.375,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.125,
+          "low": 0.0,
+          "high": 0.375,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "cpu/structured/compact-full": {
+      "n": 8,
+      "won": 0,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "cpu/structured/opt_compact-compact": {
+      "n": 8,
+      "won": 2,
+      "lost": 0,
+      "all_candidate_parity": false,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.5,
+          "low": 0.125,
+          "high": 0.875,
+          "p_exact": 0.125
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "mean": 0.5,
+          "low": 0.125,
+          "high": 0.875,
+          "p_exact": 0.125
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        }
+      }
+    },
+    "cpu/structured/opt_compact-full": {
+      "n": 8,
+      "won": 2,
+      "lost": 0,
+      "all_candidate_parity": false,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.5,
+          "low": 0.125,
+          "high": 0.875,
+          "p_exact": 0.125
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "mean": 0.5,
+          "low": 0.125,
+          "high": 0.875,
+          "p_exact": 0.125
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        }
+      }
+    },
+    "cpu/structured/opt_compact-opt_full": {
+      "n": 8,
+      "won": 1,
+      "lost": 0,
+      "all_candidate_parity": false,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.125,
+          "low": 0.0,
+          "high": 0.375,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.125,
+          "low": 0.0,
+          "high": 0.375,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.625,
+          "p_exact": 0.5
+        }
+      }
+    },
+    "gpu/mix2_cap24/guard_verify-exact_scalar": {
+      "n": 4,
+      "won": 0,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "mean": 0.5,
+          "low": 0.0,
+          "high": 1.0,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.75,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix2_cap24/chunk_verify-guard_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            -2,
+            0
+          ],
+          "mean": -0.5,
+          "low": -1.5,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix2_cap24/early_verify-chunk_verify": {
+      "n": 4,
+      "won": 1,
+      "lost": 1,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "mean": 0.5,
+          "low": 0.0,
+          "high": 1.5,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.75,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.75,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix2_cap24/early_verify-guard_verify": {
+      "n": 4,
+      "won": 1,
+      "lost": 1,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            -1
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix2_cap6/guard_verify-exact_scalar": {
+      "n": 4,
+      "won": 2,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "mean": 0.5,
+          "low": 0.0,
+          "high": 1.0,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "mean": 0.5,
+          "low": 0.0,
+          "high": 1.0,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "mean": 0.5,
+          "low": 0.0,
+          "high": 1.5,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "mean": 0.75,
+          "low": 0.0,
+          "high": 1.5,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "mean": 0.5,
+          "low": 0.0,
+          "high": 1.0,
+          "p_exact": 0.5
+        }
+      }
+    },
+    "gpu/mix2_cap6/chunk_verify-guard_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 1,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix2_cap6/early_verify-chunk_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 1,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            -1
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            -1
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            -1,
+            0,
+            0,
+            -2
+          ],
+          "mean": -0.75,
+          "low": -1.5,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix2_cap6/early_verify-guard_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 2,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            -1,
+            -1,
+            0,
+            -2
+          ],
+          "mean": -1.0,
+          "low": -1.75,
+          "high": -0.25,
+          "p_exact": 0.25
+        },
+        "final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix6_cap24/guard_verify-exact_scalar": {
+      "n": 4,
+      "won": 3,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "mean": 0.75,
+          "low": 0.0,
+          "high": 1.5,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "mean": 0.75,
+          "low": 0.0,
+          "high": 1.5,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "mean": 0.75,
+          "low": 0.25,
+          "high": 1.0,
+          "p_exact": 0.25
+        },
+        "final": {
+          "diff": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "mean": 1.25,
+          "low": 0.5,
+          "high": 2.0,
+          "p_exact": 0.25
+        },
+        "long_final": {
+          "diff": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "mean": 0.5,
+          "low": 0.0,
+          "high": 1.0,
+          "p_exact": 0.5
+        }
+      }
+    },
+    "gpu/mix6_cap24/chunk_verify-guard_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 2,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "mean": -1.0,
+          "low": -1.0,
+          "high": -1.0,
+          "p_exact": 0.125
+        },
+        "final": {
+          "diff": [
+            0,
+            -1,
+            -2,
+            -1
+          ],
+          "mean": -1.0,
+          "low": -1.75,
+          "high": -0.25,
+          "p_exact": 0.25
+        },
+        "long_final": {
+          "diff": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        }
+      }
+    },
+    "gpu/mix6_cap24/early_verify-chunk_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.75,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.75,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix6_cap24/early_verify-guard_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 2,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "mean": -1.0,
+          "low": -1.0,
+          "high": -1.0,
+          "p_exact": 0.125
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            -2,
+            -1
+          ],
+          "mean": -0.75,
+          "low": -1.5,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            -1,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix6_cap6/guard_verify-exact_scalar": {
+      "n": 4,
+      "won": 2,
+      "lost": 1,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            1,
+            -1,
+            1
+          ],
+          "mean": 0.25,
+          "low": -0.5,
+          "high": 1.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            1,
+            -1,
+            1
+          ],
+          "mean": 0.25,
+          "low": -0.5,
+          "high": 1.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            1,
+            -2,
+            1
+          ],
+          "mean": 0.0,
+          "low": -1.25,
+          "high": 1.0,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            2,
+            -1,
+            2
+          ],
+          "mean": 0.75,
+          "low": -0.5,
+          "high": 2.0,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.75,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix6_cap6/chunk_verify-guard_verify": {
+      "n": 4,
+      "won": 1,
+      "lost": 1,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            1,
+            -1
+          ],
+          "mean": 0.0,
+          "low": -0.75,
+          "high": 0.75,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            1,
+            -1
+          ],
+          "mean": 0.0,
+          "low": -0.75,
+          "high": 0.75,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            0,
+            2,
+            -1
+          ],
+          "mean": 0.25,
+          "low": -0.75,
+          "high": 1.5,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "mean": 0.25,
+          "low": 0.0,
+          "high": 0.75,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix6_cap6/early_verify-chunk_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 2,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "mean": -0.5,
+          "low": -1.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "first": {
+          "diff": [
+            -1,
+            0,
+            -1,
+            -1
+          ],
+          "mean": -0.75,
+          "low": -1.0,
+          "high": -0.25,
+          "p_exact": 0.25
+        },
+        "final": {
+          "diff": [
+            0,
+            -2,
+            -1,
+            -2
+          ],
+          "mean": -1.25,
+          "low": -2.0,
+          "high": -0.5,
+          "p_exact": 0.25
+        },
+        "long_final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/mix6_cap6/early_verify-guard_verify": {
+      "n": 4,
+      "won": 0,
+      "lost": 2,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "mean": -0.5,
+          "low": -1.5,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            -2
+          ],
+          "mean": -0.5,
+          "low": -1.5,
+          "high": 0.0,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            -1,
+            0,
+            1,
+            -2
+          ],
+          "mean": -0.5,
+          "low": -1.5,
+          "high": 0.5,
+          "p_exact": 0.75
+        },
+        "final": {
+          "diff": [
+            0,
+            -2,
+            0,
+            -2
+          ],
+          "mean": -1.0,
+          "low": -2.0,
+          "high": 0.0,
+          "p_exact": 0.5
+        },
+        "long_final": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.25,
+          "low": -0.75,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/structured/guard_verify-exact_scalar": {
+      "n": 8,
+      "won": 22,
+      "lost": 3,
+      "all_candidate_parity": true,
+      "gate": true,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            2,
+            8,
+            3,
+            6,
+            -3,
+            1,
+            2
+          ],
+          "mean": 2.375,
+          "low": 0.25,
+          "high": 4.625,
+          "p_exact": 0.125
+        },
+        "good": {
+          "diff": [
+            0,
+            2,
+            8,
+            3,
+            6,
+            -3,
+            1,
+            2
+          ],
+          "mean": 2.375,
+          "low": 0.25,
+          "high": 4.625,
+          "p_exact": 0.125
+        },
+        "first": {
+          "diff": [
+            0,
+            3,
+            8,
+            3,
+            8,
+            -3,
+            1,
+            1
+          ],
+          "mean": 2.625,
+          "low": 0.25,
+          "high": 5.125,
+          "p_exact": 0.109375
+        },
+        "final": {
+          "diff": [
+            0,
+            5,
+            10,
+            2,
+            8,
+            0,
+            0,
+            2
+          ],
+          "mean": 3.375,
+          "low": 1.0,
+          "high": 6.0,
+          "p_exact": 0.0625
+        },
+        "long_final": {
+          "diff": [
+            0,
+            2,
+            5,
+            1,
+            5,
+            0,
+            0,
+            1
+          ],
+          "mean": 1.75,
+          "low": 0.5,
+          "high": 3.25,
+          "p_exact": 0.0625
+        }
+      }
+    },
+    "gpu/structured/exact_scalar-e6_fcfs": {
+      "n": 8,
+      "won": 1,
+      "lost": 0,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.125,
+          "low": 0.0,
+          "high": 0.375,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean": 0.125,
+          "low": 0.0,
+          "high": 0.375,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "mean": 0.125,
+          "low": -0.375,
+          "high": 0.75,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "mean": 0.125,
+          "low": 0.0,
+          "high": 0.375,
+          "p_exact": 1.0
+        },
+        "long_final": {
+          "diff": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "p_exact": 1.0
+        }
+      }
+    },
+    "gpu/structured/guard_verify-e6_fcfs": {
+      "n": 8,
+      "won": 22,
+      "lost": 2,
+      "all_candidate_parity": true,
+      "gate": true,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            2,
+            8,
+            3,
+            6,
+            -2,
+            1,
+            2
+          ],
+          "mean": 2.5,
+          "low": 0.5,
+          "high": 4.625,
+          "p_exact": 0.078125
+        },
+        "good": {
+          "diff": [
+            0,
+            2,
+            8,
+            3,
+            6,
+            -2,
+            1,
+            2
+          ],
+          "mean": 2.5,
+          "low": 0.5,
+          "high": 4.625,
+          "p_exact": 0.078125
+        },
+        "first": {
+          "diff": [
+            0,
+            2,
+            8,
+            3,
+            8,
+            -1,
+            1,
+            1
+          ],
+          "mean": 2.75,
+          "low": 0.625,
+          "high": 5.125,
+          "p_exact": 0.0625
+        },
+        "final": {
+          "diff": [
+            0,
+            5,
+            10,
+            2,
+            8,
+            0,
+            1,
+            2
+          ],
+          "mean": 3.5,
+          "low": 1.25,
+          "high": 6.125,
+          "p_exact": 0.03125
+        },
+        "long_final": {
+          "diff": [
+            0,
+            2,
+            5,
+            1,
+            5,
+            0,
+            0,
+            1
+          ],
+          "mean": 1.75,
+          "low": 0.5,
+          "high": 3.25,
+          "p_exact": 0.0625
+        }
+      }
+    },
+    "gpu/structured/chunk_verify-guard_verify": {
+      "n": 8,
+      "won": 1,
+      "lost": 18,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            -2,
+            -7,
+            -1,
+            -7,
+            1,
+            0,
+            -1
+          ],
+          "mean": -2.125,
+          "low": -4.375,
+          "high": -0.25,
+          "p_exact": 0.125
+        },
+        "good": {
+          "diff": [
+            0,
+            -2,
+            -7,
+            -1,
+            -7,
+            1,
+            0,
+            -1
+          ],
+          "mean": -2.125,
+          "low": -4.375,
+          "high": -0.25,
+          "p_exact": 0.125
+        },
+        "first": {
+          "diff": [
+            0,
+            -2,
+            -7,
+            -1,
+            -10,
+            0,
+            0,
+            -1
+          ],
+          "mean": -2.625,
+          "low": -5.375,
+          "high": -0.5,
+          "p_exact": 0.0625
+        },
+        "final": {
+          "diff": [
+            0,
+            -3,
+            -2,
+            0,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.875,
+          "low": -1.625,
+          "high": -0.25,
+          "p_exact": 0.125
+        },
+        "long_final": {
+          "diff": [
+            0,
+            -1,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "mean": -0.375,
+          "low": -0.75,
+          "high": -0.125,
+          "p_exact": 0.25
+        }
+      }
+    },
+    "gpu/structured/early_verify-chunk_verify": {
+      "n": 8,
+      "won": 6,
+      "lost": 5,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            0,
+            4,
+            -2,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "mean": 0.125,
+          "low": -0.875,
+          "high": 1.375,
+          "p_exact": 1.0
+        },
+        "good": {
+          "diff": [
+            0,
+            0,
+            4,
+            -2,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "mean": 0.125,
+          "low": -0.875,
+          "high": 1.375,
+          "p_exact": 1.0
+        },
+        "first": {
+          "diff": [
+            0,
+            -1,
+            4,
+            -2,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "mean": 0.0,
+          "low": -1.0,
+          "high": 1.375,
+          "p_exact": 1.0
+        },
+        "final": {
+          "diff": [
+            2,
+            -2,
+            2,
+            -1,
+            -7,
+            0,
+            0,
+            0
+          ],
+          "mean": -0.75,
+          "low": -2.75,
+          "high": 0.875,
+          "p_exact": 0.6875
+        },
+        "long_final": {
+          "diff": [
+            1,
+            -1,
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0
+          ],
+          "mean": -0.5,
+          "low": -1.625,
+          "high": 0.25,
+          "p_exact": 0.75
+        }
+      }
+    },
+    "gpu/structured/early_verify-guard_verify": {
+      "n": 8,
+      "won": 3,
+      "lost": 19,
+      "all_candidate_parity": true,
+      "gate": false,
+      "deltas": {
+        "strict": {
+          "diff": [
+            0,
+            -2,
+            -3,
+            -3,
+            -6,
+            1,
+            -1,
+            -2
+          ],
+          "mean": -2.0,
+          "low": -3.5,
+          "high": -0.625,
+          "p_exact": 0.046875
+        },
+        "good": {
+          "diff": [
+            0,
+            -2,
+            -3,
+            -3,
+            -6,
+            1,
+            -1,
+            -2
+          ],
+          "mean": -2.0,
+          "low": -3.5,
+          "high": -0.625,
+          "p_exact": 0.046875
+        },
+        "first": {
+          "diff": [
+            0,
+            -3,
+            -3,
+            -3,
+            -9,
+            0,
+            -1,
+            -2
+          ],
+          "mean": -2.625,
+          "low": -4.75,
+          "high": -1.0,
+          "p_exact": 0.03125
+        },
+        "final": {
+          "diff": [
+            2,
+            -5,
+            0,
+            -1,
+            -8,
+            -1,
+            0,
+            0
+          ],
+          "mean": -1.625,
+          "low": -3.875,
+          "high": 0.25,
+          "p_exact": 0.3125
+        },
+        "long_final": {
+          "diff": [
+            1,
+            -2,
+            -1,
+            0,
+            -5,
+            0,
+            0,
+            0
+          ],
+          "mean": -0.875,
+          "low": -2.25,
+          "high": 0.125,
+          "p_exact": 0.375
+        }
+      }
+    }
+  },
+  "mixed_slices": {
+    "gpu/mix2_cap24/chunk_verify": {
+      "structured": {
+        "normal": 16,
+        "completed": 9,
+        "correct": 7,
+        "first": 2,
+        "evaluated_outputs": 9,
+        "first_observed": 9,
+        "capacity": 5,
+        "timeout": 2,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 10,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      },
+      "public": {
+        "normal": 48,
+        "completed": 15,
+        "partial_evaluable": 9,
+        "evaluated_outputs": 24,
+        "first_observed": 24,
+        "capacity": 17,
+        "timeout": 16,
+        "first": 1,
+        "correct": 2
+      }
+    },
+    "gpu/mix2_cap24/early_verify": {
+      "structured": {
+        "normal": 16,
+        "completed": 6,
+        "partial_evaluable": 1,
+        "evaluated_outputs": 7,
+        "first_observed": 7,
+        "capacity": 6,
+        "timeout": 4,
+        "realigned_calls": 6,
+        "guard_fallbacks": 2,
+        "verify_calls": 12,
+        "correct": 4,
+        "final": 1,
+        "long_final": 1
+      },
+      "public": {
+        "normal": 48,
+        "completed": 15,
+        "first": 5,
+        "partial_evaluable": 8,
+        "evaluated_outputs": 23,
+        "first_observed": 23,
+        "capacity": 16,
+        "timeout": 17,
+        "donations": 2,
+        "correct": 3,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      }
+    },
+    "gpu/mix2_cap24/exact_scalar": {
+      "structured": {
+        "normal": 16,
+        "completed": 6,
+        "first": 2,
+        "evaluated_outputs": 8,
+        "first_observed": 8,
+        "capacity": 6,
+        "timeout": 4,
+        "guard_fallbacks": 1,
+        "correct": 4,
+        "partial_evaluable": 2,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      },
+      "public": {
+        "normal": 48,
+        "completed": 17,
+        "partial_evaluable": 8,
+        "evaluated_outputs": 25,
+        "first_observed": 25,
+        "capacity": 16,
+        "timeout": 15,
+        "first": 3,
+        "correct": 4
+      }
+    },
+    "gpu/mix2_cap24/guard_verify": {
+      "structured": {
+        "normal": 16,
+        "completed": 7,
+        "first": 2,
+        "evaluated_outputs": 7,
+        "first_observed": 7,
+        "capacity": 5,
+        "timeout": 4,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 12,
+        "correct": 5,
+        "final": 2,
+        "long_final": 1,
+        "good": 1,
+        "strict": 1
+      },
+      "public": {
+        "normal": 48,
+        "completed": 14,
+        "partial_evaluable": 5,
+        "evaluated_outputs": 19,
+        "first_observed": 19,
+        "capacity": 18,
+        "timeout": 16,
+        "first": 3,
+        "correct": 5,
+        "final": 1
+      }
+    },
+    "gpu/mix2_cap6/chunk_verify": {
+      "structured": {
+        "normal": 16,
+        "completed": 7,
+        "first": 2,
+        "evaluated_outputs": 8,
+        "first_observed": 8,
+        "capacity": 7,
+        "timeout": 2,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 8,
+        "correct": 5,
+        "final": 3,
+        "long_final": 2,
+        "partial_evaluable": 1,
+        "good": 1,
+        "strict": 1
+      },
+      "public": {
+        "normal": 48,
+        "completed": 26,
+        "correct": 5,
+        "partial_evaluable": 10,
+        "evaluated_outputs": 36,
+        "first_observed": 36,
+        "capacity": 9,
+        "timeout": 13,
+        "first": 5,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      }
+    },
+    "gpu/mix2_cap6/early_verify": {
+      "structured": {
+        "normal": 16,
+        "completed": 10,
+        "correct": 8,
+        "evaluated_outputs": 11,
+        "first_observed": 11,
+        "capacity": 5,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 8,
+        "partial_evaluable": 1,
+        "timeout": 1,
+        "final": 2,
+        "long_final": 1
+      },
+      "public": {
+        "normal": 48,
+        "completed": 27,
+        "correct": 6,
+        "evaluated_outputs": 30,
+        "first_observed": 30,
+        "capacity": 13,
+        "donations": 2,
+        "first": 4,
+        "partial_evaluable": 3,
+        "timeout": 8,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      }
+    },
+    "gpu/mix2_cap6/exact_scalar": {
+      "structured": {
+        "normal": 16,
+        "first": 3,
+        "partial_evaluable": 2,
+        "evaluated_outputs": 6,
+        "first_observed": 6,
+        "capacity": 8,
+        "timeout": 4,
+        "guard_fallbacks": 1,
+        "completed": 4,
+        "correct": 3,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      },
+      "public": {
+        "normal": 48,
+        "capacity": 16,
+        "timeout": 15,
+        "completed": 17,
+        "first": 3,
+        "evaluated_outputs": 21,
+        "first_observed": 21,
+        "correct": 5,
+        "partial_evaluable": 4
+      }
+    },
+    "gpu/mix2_cap6/guard_verify": {
+      "structured": {
+        "normal": 16,
+        "completed": 11,
+        "correct": 9,
+        "first": 3,
+        "partial_evaluable": 2,
+        "evaluated_outputs": 13,
+        "first_observed": 13,
+        "timeout": 2,
+        "realigned_calls": 6,
+        "guard_fallbacks": 2,
+        "verify_calls": 10,
+        "final": 3,
+        "long_final": 2,
+        "good": 2,
+        "strict": 2,
+        "capacity": 3
+      },
+      "public": {
+        "normal": 48,
+        "completed": 32,
+        "correct": 5,
+        "evaluated_outputs": 36,
+        "first_observed": 36,
+        "capacity": 12,
+        "first": 5,
+        "partial_evaluable": 4,
+        "timeout": 4,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      }
+    },
+    "gpu/mix6_cap24/chunk_verify": {
+      "structured": {
+        "normal": 48,
+        "completed": 13,
+        "correct": 11,
+        "partial_evaluable": 3,
+        "evaluated_outputs": 16,
+        "first_observed": 16,
+        "capacity": 20,
+        "timeout": 15,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 19,
+        "first": 2,
+        "final": 3,
+        "good": 2,
+        "strict": 2
+      },
+      "public": {
+        "normal": 16,
+        "capacity": 5,
+        "timeout": 9,
+        "completed": 2,
+        "first": 1,
+        "partial_evaluable": 3,
+        "evaluated_outputs": 5,
+        "first_observed": 5,
+        "correct": 1
+      }
+    },
+    "gpu/mix6_cap24/early_verify": {
+      "structured": {
+        "normal": 48,
+        "completed": 15,
+        "evaluated_outputs": 16,
+        "first_observed": 16,
+        "capacity": 19,
+        "timeout": 14,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 16,
+        "correct": 13,
+        "first": 2,
+        "final": 4,
+        "long_final": 1,
+        "good": 2,
+        "strict": 2,
+        "donations": 1,
+        "partial_evaluable": 1
+      },
+      "public": {
+        "normal": 16,
+        "partial_evaluable": 4,
+        "evaluated_outputs": 7,
+        "first_observed": 7,
+        "capacity": 4,
+        "timeout": 9,
+        "completed": 3,
+        "first": 1,
+        "correct": 1
+      }
+    },
+    "gpu/mix6_cap24/exact_scalar": {
+      "structured": {
+        "normal": 48,
+        "completed": 11,
+        "evaluated_outputs": 17,
+        "first_observed": 17,
+        "capacity": 20,
+        "timeout": 17,
+        "guard_fallbacks": 1,
+        "correct": 9,
+        "first": 3,
+        "partial_evaluable": 6,
+        "final": 2,
+        "good": 1,
+        "strict": 1
+      },
+      "public": {
+        "normal": 16,
+        "capacity": 8,
+        "timeout": 6,
+        "completed": 2,
+        "first": 1,
+        "partial_evaluable": 1,
+        "evaluated_outputs": 3,
+        "first_observed": 3
+      }
+    },
+    "gpu/mix6_cap24/guard_verify": {
+      "structured": {
+        "normal": 48,
+        "completed": 24,
+        "first": 6,
+        "evaluated_outputs": 24,
+        "first_observed": 24,
+        "capacity": 15,
+        "timeout": 9,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 31,
+        "correct": 21,
+        "final": 6,
+        "long_final": 2,
+        "good": 4,
+        "strict": 4
+      },
+      "public": {
+        "normal": 16,
+        "capacity": 3,
+        "timeout": 8,
+        "partial_evaluable": 1,
+        "evaluated_outputs": 6,
+        "first_observed": 6,
+        "completed": 5,
+        "first": 1,
+        "correct": 1,
+        "final": 1
+      }
+    },
+    "gpu/mix6_cap6/chunk_verify": {
+      "structured": {
+        "normal": 48,
+        "completed": 31,
+        "correct": 27,
+        "first": 5,
+        "evaluated_outputs": 32,
+        "first_observed": 32,
+        "capacity": 13,
+        "timeout": 4,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 33,
+        "final": 7,
+        "long_final": 2,
+        "good": 4,
+        "strict": 4,
+        "partial_evaluable": 1
+      },
+      "public": {
+        "normal": 16,
+        "completed": 12,
+        "correct": 2,
+        "partial_evaluable": 1,
+        "evaluated_outputs": 13,
+        "first_observed": 13,
+        "timeout": 2,
+        "first": 1,
+        "capacity": 2,
+        "final": 1
+      }
+    },
+    "gpu/mix6_cap6/early_verify": {
+      "structured": {
+        "normal": 48,
+        "completed": 27,
+        "correct": 25,
+        "partial_evaluable": 1,
+        "evaluated_outputs": 28,
+        "first_observed": 28,
+        "capacity": 15,
+        "timeout": 6,
+        "realigned_calls": 3,
+        "guard_fallbacks": 1,
+        "verify_calls": 28,
+        "donations": 4,
+        "first": 2,
+        "final": 2,
+        "long_final": 1,
+        "good": 2,
+        "strict": 2
+      },
+      "public": {
+        "normal": 16,
+        "capacity": 4,
+        "timeout": 3,
+        "completed": 9,
+        "evaluated_outputs": 9,
+        "first_observed": 9,
+        "first": 1,
+        "correct": 2,
+        "final": 1,
+        "donations": 1
+      }
+    },
+    "gpu/mix6_cap6/exact_scalar": {
+      "structured": {
+        "normal": 48,
+        "completed": 26,
+        "correct": 23,
+        "first": 4,
+        "partial_evaluable": 7,
+        "evaluated_outputs": 33,
+        "first_observed": 33,
+        "capacity": 14,
+        "timeout": 8,
+        "guard_fallbacks": 1,
+        "final": 4,
+        "long_final": 1,
+        "good": 3,
+        "strict": 3
+      },
+      "public": {
+        "normal": 16,
+        "completed": 8,
+        "evaluated_outputs": 8,
+        "first_observed": 8,
+        "capacity": 4,
+        "timeout": 4,
+        "first": 1,
+        "correct": 1
+      }
+    },
+    "gpu/mix6_cap6/guard_verify": {
+      "structured": {
+        "normal": 48,
+        "completed": 36,
+        "correct": 31,
+        "first": 4,
+        "evaluated_outputs": 37,
+        "first_observed": 37,
+        "capacity": 11,
+        "realigned_calls": 6,
+        "guard_fallbacks": 2,
+        "verify_calls": 34,
+        "final": 6,
+        "long_final": 2,
+        "good": 3,
+        "strict": 3,
+        "partial_evaluable": 1,
+        "timeout": 1
+      },
+      "public": {
+        "normal": 16,
+        "completed": 11,
+        "correct": 3,
+        "evaluated_outputs": 12,
+        "first_observed": 12,
+        "capacity": 4,
+        "partial_evaluable": 1,
+        "timeout": 1,
+        "first": 1,
+        "final": 1,
+        "good": 1,
+        "strict": 1
+      }
+    }
+  },
+  "cpu_micro": {
+    "prefix": {
+      "n": 8,
+      "first_observed": 8,
+      "median_ttft": 7.064293017523596,
+      "first_on_time": 1,
+      "matched": 8,
+      "median_prefill_tokens": 58.0
+    },
+    "full": {
+      "n": 8,
+      "first_observed": 8,
+      "median_ttft": 9.959031605016207,
+      "first_on_time": 0,
+      "matched": 8,
+      "median_prefill_tokens": 89.0
+    },
+    "resident": {
+      "n": 8,
+      "first_observed": 8,
+      "median_ttft": 8.91131177303032,
+      "first_on_time": 0,
+      "matched": 8,
+      "median_prefill_tokens": 89.0
+    },
+    "opt_full": {
+      "n": 8,
+      "first_observed": 8,
+      "median_ttft": 6.097851772996364,
+      "first_on_time": 1,
+      "matched": 8,
+      "median_prefill_tokens": 58.0
+    },
+    "compact": {
+      "n": 8,
+      "first_observed": 8,
+      "median_ttft": 9.426020932005486,
+      "first_on_time": 0,
+      "matched": 8,
+      "median_prefill_tokens": 74.5
+    },
+    "opt_compact": {
+      "n": 8,
+      "first_observed": 8,
+      "median_ttft": 5.204524676024448,
+      "first_on_time": 1,
+      "matched": 8,
+      "median_prefill_tokens": 43.5
+    }
+  },
+  "diagnostic": {
+    "n": 11,
+    "repeat_equal": 11,
+    "archived_equal": 11,
+    "variants": {
+      "chunk32": {
+        "n": 11,
+        "match": 6,
+        "logged": 5
+      },
+      "full": {
+        "n": 11,
+        "match": 11,
+        "logged": 0
+      },
+      "full_explicit": {
+        "n": 11,
+        "match": 11,
+        "logged": 0
+      },
+      "prefix": {
+        "n": 10,
+        "match": 4,
+        "logged": 6
+      },
+      "prefix_verify8": {
+        "n": 10,
+        "match": 4,
+        "logged": 6
+      },
+      "verify8": {
+        "n": 11,
+        "match": 9,
+        "logged": 2
+      }
+    }
+  },
+  "oracle_form_changes": [
+    {
+      "seed": 270101,
+      "cases": 8,
+      "changed": 1
+    },
+    {
+      "seed": 270113,
+      "cases": 8,
+      "changed": 1
+    },
+    {
+      "seed": 270127,
+      "cases": 8,
+      "changed": 0
+    },
+    {
+      "seed": 270131,
+      "cases": 8,
+      "changed": 0
+    },
+    {
+      "seed": 270139,
+      "cases": 8,
+      "changed": 0
+    },
+    {
+      "seed": 270149,
+      "cases": 8,
+      "changed": 1
+    },
+    {
+      "seed": 270161,
+      "cases": 8,
+      "changed": 0
+    },
+    {
+      "seed": 270173,
+      "cases": 8,
+      "changed": 1
+    }
+  ],
+  "partial": false
+}

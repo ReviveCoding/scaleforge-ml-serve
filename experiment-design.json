@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "baseline": {
+    "release": "E7",
+    "device": "RTX 4090 Laptop GPU",
+    "policy": "guard_verify",
+    "queue": "FCFS",
+    "admission_capacity": 7,
+    "normal_offers": 16,
+    "control_offers": 2,
+    "arrival_horizon_s": 18,
+    "ttft_s": 4.331527035000363,
+    "p95_gap_s": 0.7219211725000605,
+    "e2e_s": 7.219211725000605
+  },
+  "stages": [
+    {
+      "id": "E8.0",
+      "requires": [],
+      "focus": "reference_and_controls"
+    },
+    {
+      "id": "E8.1",
+      "requires": [
+        "E8.0"
+      ],
+      "focus": "adapter_residency"
+    },
+    {
+      "id": "E8.2",
+      "requires": [
+        "E8.0"
+      ],
+      "focus": "completed_cache_and_inflight_join"
+    },
+    {
+      "id": "E8.3",
+      "requires": [
+        "E8.0"
+      ],
+      "focus": "residual_service_time"
+    },
+    {
+      "id": "E8.4",
+      "requires": [
+        "E8.3"
+      ],
+      "focus": "deadline_calibration_and_queue_order"
+    },
+    {
+      "id": "E8.5",
+      "requires": [
+        "E8.1",
+        "E8.2"
+      ],
+      "focus": "resource_interaction"
+    },
+    {
+      "id": "E8.6",
+      "requires": [
+        "E8.0"
+      ],
+      "focus": "public_arithmetic_quality"
+    },
+    {
+      "id": "E8.7",
+      "requires": [
+        "E8.0"
+      ],
+      "focus": "cpu_full_prefill"
+    },
+    {
+      "id": "E8.8",
+      "requires": [
+        "E8.0"
+      ],
+      "focus": "mechanism_specific_extension"
+    },
+    {
+      "id": "E8.9",
+      "requires": [
+        "E8.0"
+      ],
+      "focus": "confirm_one_locked_candidate"
+    }
+  ],
+  "implemented_development": {
+    "gpu_micro_pairs": 16,
+    "gpu_micro_trials": 32,
+    "gpu_historical_replays": 4,
+    "gpu_running_cancel_controls": 4,
+    "gpu_conditional_windows": 16,
+    "cpu_isolated_pairs": 8,
+    "cpu_isolated_trials": 16
+  },
+  "proposed_design": {
+    "duplicate_share_pct": [
+      0,
+      10,
+      25,
+      50
+    ],
+    "windows_per_duplicate_block": 5,
+    "primary_duplicate_share_pct": 25,
+    "allowable_overtakes_per_request": 1,
+    "power_target": 0.8,
+    "confirm_seed_block_grid": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      96
+    ],
+    "bootstrap_repetitions": 30000,
+    "practical_strict_success_gain_per_window": 1,
+    "practical_absolute_question_accuracy_gain": 0.05
+  }
+}

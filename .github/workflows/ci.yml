@@ -1,0 +1,49 @@
+name: Serving checks
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      HF_HUB_OFFLINE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Verify recorded results
+        run: python -B scripts/verify_evidence.py
+      - name: Run device-free regression suite
+        run: python -B tests/preexperiment_suite.py
+      - name: Check launcher locks and resource guard
+        env:
+          PYTHONPATH: src:analysis:tests
+        run: |
+          python -B -m unittest -v \
+            test_review_repairs.LauncherLockTests \
+            test_adapter_pilot.PilotTests.test_gpu_shell_entry_reaches_project_guard_without_model_packages
+      - name: Freeze the release and validate every stage plan
+        run: |
+          bundle="$RUNNER_TEMP/g2-plan"
+          python -B src/e8.py freeze "$bundle" --ram-bytes 17179869184 --vram-bytes 8589934592
+          python -B tests/e8_commands.py "$bundle" > "$RUNNER_TEMP/plans.json"
+          python -c 'import json,sys; p=json.load(open(sys.argv[1])); assert len(p["modes"]) == 33 and not any(p["production_boundary_calls"])' "$RUNNER_TEMP/plans.json"

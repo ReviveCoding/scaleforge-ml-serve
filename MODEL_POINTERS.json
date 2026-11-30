@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "runtime_root_env": [
+    "G2_GPU_BASE",
+    "G2_CPU_BASE"
+  ],
+  "weights": "e5/assets/weights",
+  "adapters": {
+    "bank": "31aeed7bac89c8bf8d41a6f44926a405be03ce1c010a2c5587f19c25b2af2b68",
+    "code": "ad84098fe32f73fb3f7acb8d8ddb178cb39717718d21d040c6bcc161d4ec8243"
+  },
+  "model_manifest_env": "G2_ASSET_MANIFEST"
+}

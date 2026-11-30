@@ -1,0 +1,22 @@
+{
+  "arms": [
+    "exact_scalar",
+    "guard_verify",
+    "chunk_verify",
+    "early_verify"
+  ],
+  "balanced_order": "Rotate independently shuffled four-arm orders over four seeds within each share and cap cell",
+  "public_rows": "E6 public development file, previously unused indices 32 to 63; within seed the same slot has the same question across caps and shares. Each workload has eight templates twice plus two controls.",
+  "factors": {
+    "fraction_structured": [
+      0.25,
+      0.75
+    ],
+    "public_answer_token_cap": [
+      6,
+      24
+    ]
+  },
+  "expected_gpu_main_windows": 40,
+  "expected_gpu_mix_windows": 64
+}
