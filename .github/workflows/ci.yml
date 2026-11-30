@@ -47,3 +47,12 @@ jobs:
           python -B src/e8.py freeze "$bundle" --ram-bytes 17179869184 --vram-bytes 8589934592
           python -B tests/e8_commands.py "$bundle" > "$RUNNER_TEMP/plans.json"
           python -c 'import json,sys; p=json.load(open(sys.argv[1])); assert len(p["modes"]) == 33 and not any(p["production_boundary_calls"])' "$RUNNER_TEMP/plans.json"
+      - name: Verify a fresh source archive
+        run: |
+          archive_dir="$RUNNER_TEMP/g2-source"
+          mkdir "$archive_dir"
+          git archive HEAD | tar -x -C "$archive_dir"
+          cd "$archive_dir"
+          python -B scripts/verify_evidence.py
+          python -B src/e8.py freeze "$RUNNER_TEMP/zip-plan" --ram-bytes 17179869184 --vram-bytes 8589934592
+          python -c 'import json, os, pathlib; path=pathlib.Path(os.environ["RUNNER_TEMP"])/"zip-plan"/"bundle.json"; assert json.loads(path.read_bytes())["head"] == os.environ["GITHUB_SHA"]'

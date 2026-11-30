@@ -6,13 +6,20 @@ ScaleForge-ML-Serve measures whether a model server can deliver the correct toke
 
 On an RTX 4090 Laptop GPU, width-8 guarded verification met the strict endpoint for 31 of 128 structured requests. Single-token first-come, first-served decoding met it for 12 of the same 128 requests. Across eight paired seeds, 22 requests gained strict success and three lost it. The mean difference was 2.375 successes per 18-second arrival window. The paired bootstrap 95% interval was 0.25 to 4.625 and the exact two-sided sign-flip p-value was 0.125.
 
-The endpoint requires an exact task answer, agreement with independent greedy decoding, and compliance with three timing limits. The first-token and final-response clocks start at scheduled arrival. These are 4.332 seconds to the first token, 0.722 seconds for the within-response p95 inter-token gap, and 7.219 seconds to the final answer. Rejected and timed-out requests stay in the denominator. The selected GPU condition completed 100, rejected 19 and timed out nine. Observed token and control violations were both zero.
+The endpoint requires an exact task answer, agreement with independent greedy decoding, and compliance with three timing limits. The first-token and final-response clocks start at scheduled arrival. The limits are 4.332 seconds to the first token, 0.722 seconds for the within-response p95 inter-token gap, and 7.219 seconds to the final answer. Rejected and timed-out requests stay in the denominator. The selected GPU condition completed 100, rejected 19 and timed out nine. Observed token and control violations were both zero.
 
 The E8 offline records cover an independent recount of 125 totals across 25 conditions, service-time fitting from 128 CPU decisions, deadline calibration from 384 GPU decisions, and registration of distinct GSM8K questions. The E8 device pilots had zero attempts at this checkpoint. The E7 performance comparison applies to the structured workload above.
 
 ## Reproduce the checks
 
-Use a Git clone on Linux or WSL with Python 3.10 or 3.12. The Git bundle on the release page also supports an offline clone. The following checks use the Python standard library and the evidence in this checkout.
+Use Linux or WSL with Python 3.10 or 3.12. For continued development, clone the release bundle offline. For inspection or planning, extract the release ZIP and run the same commands from its top-level directory. Each export records its source commit.
+
+```bash
+git clone -b main scaleforge-ml-serve-v0.1.1.bundle scaleforge-ml-serve
+cd scaleforge-ml-serve
+```
+
+The following checks use the Python standard library and the evidence shipped with the release.
 
 ```bash
 python3 -B scripts/verify_evidence.py

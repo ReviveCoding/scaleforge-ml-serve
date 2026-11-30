@@ -3,10 +3,12 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
 import sys
+import tempfile
 from uuid import uuid4
 
 from artifacts import save_new
@@ -32,25 +34,50 @@ def inputs(root):
             for path in paths}
 
 
+def source_revision(root):
+    if (root / '.git').exists():
+        git = ['git', '--no-optional-locks', '-C', str(root)]
+        head = subprocess.check_output(git + ['rev-parse', '--verify', 'HEAD'], text=True).strip()
+        branch = subprocess.check_output(git + ['branch', '--show-current'], text=True).strip()
+        return head, branch
+    stamp = root / 'archive-commit.txt'
+    if stamp.is_file():
+        head = stamp.read_text(encoding='ascii').strip()
+        if re.fullmatch(r'[0-9a-f]{40}|[0-9a-f]{64}', head):
+            return head, ''
+    raise ValueError('Cannot identify this source. Use a release ZIP or clone the Git bundle.')
+
+
 def initialize(root, *, e8_job=None):
-    root.mkdir(parents=True, exist_ok=False)
+    if os.path.lexists(root):
+        raise FileExistsError(root)
+    head, branch = source_revision(WORK)
     hashes = inputs(WORK)
-    for name in hashes:
-        target = root / name
-        target.parent.mkdir(exist_ok=True)
-        shutil.copyfile(WORK / name, target)
-    if inputs(root) != hashes:
-        raise ValueError('source changed during snapshot')
-    (root / 'results').mkdir()
-    extra={}
-    if e8_job is not None:
-        from e8_contract import digest
-        save_new(root/'e8-job.json',e8_job)
-        extra['e8_job_digest']=digest(e8_job)
-    git = ['git', '--no-optional-locks', '-C', str(WORK)]
-    save_new(root / 'bundle.json', dict(schema=1, bundle_id=uuid4().hex, source=str(WORK), inputs=hashes, **extra,
-             head=subprocess.check_output(git + ['rev-parse', 'HEAD'], text=True).strip(),
-             branch=subprocess.check_output(git + ['branch', '--show-current'], text=True).strip()))
+    root.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=root.parent) as tmp:
+        stage = Path(tmp) / 'snapshot'
+        stage.mkdir()
+        for name in hashes:
+            target = stage / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(WORK / name, target)
+        if inputs(stage) != hashes:
+            raise ValueError('source changed during snapshot')
+        (stage / 'results').mkdir()
+        manifest = dict(schema=1, bundle_id=uuid4().hex, source=str(WORK),
+                        inputs=hashes, head=head, branch=branch)
+        if e8_job is not None:
+            from e8_contract import digest
+            save_new(stage / 'e8-job.json', e8_job)
+            manifest['e8_job_digest'] = digest(e8_job)
+        save_new(stage / 'bundle.json', manifest)
+        # Claim an unused destination before publishing the complete directory.
+        root.mkdir()
+        try:
+            stage.replace(root)
+        except OSError:
+            root.rmdir()
+            raise
 
 
 def launch(stage, root):

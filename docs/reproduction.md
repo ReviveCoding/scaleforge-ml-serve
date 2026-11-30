@@ -2,7 +2,7 @@
 
 ## What the release can reproduce
 
-The E7 evidence covers 136 arrival windows on CPU and GPU, with 2,176 normal requests and 272 controls. The independent verifier recomputes the counts from timestamped worker deliveries and reference token IDs. It checks the paired structured comparison, adapter timing aggregates and all four E8 receipt-to-result hashes. The fit and calibration used historical windows from separate devices, seeds, sessions and time ranges.
+The E7 evidence covers 136 arrival windows on CPU and GPU, with 2,176 normal requests and 272 controls. The independent verifier recomputes the counts from timestamped worker deliveries and reference token IDs. It reconciles each of the 2,176 scored requests with its seed, device and policy window, then checks the paired structured comparison, adapter timing aggregates and all four E8 receipt-to-result hashes. The fit and calibration used historical windows from separate devices, seeds, sessions and time ranges.
 
 `evidence/e7/results/` contains projections of the original window records. Request bodies and audit text are represented by SHA-256 fingerprints for matching repeated inputs. The projection retains numeric answers, reference and emitted token IDs, timestamps, status and control outcomes. Non-numeric decoded text is fingerprinted. The analysis summary and offline result files retain their original bytes. `evidence/e7/source-digests.json` records the original window and oracle hashes. Projected window bytes have different hashes. The prior exposure index contains question identifiers and fingerprints.
 
@@ -12,6 +12,12 @@ The E7 evidence covers 136 arrival windows on CPU and GPU, with 2,176 normal req
 | Fit | 128 CPU decisions across eight windows, including 10 completions, 16 censored observations and 102 undispatched requests |
 | Calibrate | 384 GPU decisions across 24 windows, using the previously fitted model |
 | Register | 575 eligible unique GSM8K training questions. Assigned 64 to development, 32 to calibration, 32 to selection and 128 to the initial confirmation registry |
+
+## Resume on a different computer
+
+The Git bundle contains the development history and tag. Run `sha256sum -c SHA256SUMS` alongside the two release downloads before cloning. The ZIP supports planning and evidence checks without a Git checkout. Extract it to a local Linux filesystem before freezing a run. A frozen run records its input files and source paths. Create a fresh run bundle when a working directory has moved.
+
+To continue a historical run at its original checkpoint, use the private research package. It includes the original checkout, runtime dependencies, device-specific assets and the four offline receipts. Its restore guide keeps the archived paths valid in a separate Linux workspace. Model weights, answer keys and local environment settings are distributed separately from GitHub.
 
 ## Reconstruct a device workload
 

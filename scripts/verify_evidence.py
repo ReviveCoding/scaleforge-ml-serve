@@ -1,6 +1,7 @@
 """Recount the historical windows and check the four recorded offline results."""
 import csv
 import json
+from collections import defaultdict
 from pathlib import Path
 import shutil
 import sys
@@ -11,6 +12,29 @@ sys.path[:0] = [str(ROOT / "src"), str(ROOT / "analysis")]
 from adapter_history import summarize
 from e8_contract import checked, load_json, sha_file
 from independent_check import recount
+from eligibility import validate_matrix
+
+
+def verify_windows(windows, requests, protocol):
+    validate_matrix(windows, protocol)
+    groups = defaultdict(dict)
+    def key(row):
+        return row["device"], row["group"], row["arm"], row["seed"]
+    for request in requests:
+        group = groups[key(request)]
+        rid = request["rid"]
+        checked(rid not in group, f"duplicate request {rid} in {key(request)}")
+        group[rid] = request
+    checked(set(groups) == {key(window) for window in windows}, "request and window cells differ")
+    metrics = ("correct", "first", "final", "long_final", "good", "strict", "finish_mismatch", "partial_mismatch")
+    for window in windows:
+        rows = groups[key(window)].values()
+        checked(len(rows) == int(window["normal"]) == 16, f"normal offer count differs in {key(window)}")
+        for column in ("completed", *metrics):
+            field = "complete" if column == "completed" else column
+            values = [row[field] for row in rows]
+            checked(all(value in ("0", "1") for value in values)
+                    and sum(map(int, values)) == int(window[column]), f"{field} differs in {key(window)}")
 
 
 def verify():
@@ -50,6 +74,7 @@ def verify():
     with (e7 / "analysis_out/windows.csv").open(newline="") as stream:
         windows = list(csv.DictReader(stream))
     checked((len(windows), len(requests)) == (136, 2176), "incomplete arrival windows")
+    verify_windows(windows, requests, load_json(ROOT / "data/protocol.json"))
     scores = {}
     for row in requests:
         if row["device"] == "gpu" and row["group"] == "structured" and row["arm"] in ("exact_scalar", "guard_verify"):
