@@ -632,7 +632,8 @@ def offline(stage, action, root, job, prior, out):
         public_registry = receipt(root, "E8.6/register", job["scope"])
         metadata = public_registry["splits"]["confirmation"]
         if power["endpoint"] == "arithmetic":
-            metadata = [r for r in metadata if r["id"] in set(registration["items"])]
+            registered_ids = set(registration["items"])
+            metadata = [r for r in metadata if r["id"] in registered_ids]
         checked(
             not set(selection["exposed_hashes"]).intersection(r["hash"] for r in metadata)
             and not set(selection.get("exposed_families", [])).intersection(r["family"] for r in metadata),
