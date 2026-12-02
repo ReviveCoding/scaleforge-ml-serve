@@ -331,10 +331,11 @@ def train(rows):
             if method == "residual":
                 ys = [v - remaining_work(model, r["features"]) for r, v in zip(observations, ys)]
             model["occupancy"][method] = ridge(xs, ys)
+    calibration_predictions = [predict(model, r["features"], "residual") for r in eligible]
     model["expansion"] = [
         max(
             0.0,
-            quantile([r["target"][j] - predict(model, r["features"], "residual")[j] for r in eligible], 0.9),
+            quantile([r["target"][j] - p[j] for r, p in zip(eligible, calibration_predictions)], 0.9),
         )
         for j in range(3)
     ]

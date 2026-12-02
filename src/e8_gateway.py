@@ -38,6 +38,7 @@ class Gateway:
         self.cache = OrderedDict()
         self.queue = []
         self.rows = {}
+        self.pending_count = 0
         self.lanes = [[] for _ in range(transport.lanes)]
         self.busy = set()
         self.cleanup = {}
@@ -79,6 +80,7 @@ class Gateway:
         if r["status"] != "pending":
             return
         r.update(status=status, cause=cause, terminal=at)
+        self.pending_count -= 1
         if status == "completed":
             r["text"] = self.decode(r["tokens"])
             entry = r.get("_cacheable")
@@ -172,6 +174,7 @@ class Gateway:
             _flush=None,
         )
         self.rows[rid] = r
+        self.pending_count += 1
         self.log("arrival", at, rid=rid, original=r["original"], attempt=r["attempt"], scheduled=a["offset"])
         try:
             q, release = self.prepare(a)
@@ -190,7 +193,7 @@ class Gateway:
         self.settle(at)
         if r["status"] != "pending":
             return
-        if sum(x["status"] == "pending" for x in self.rows.values()) > 7:
+        if self.pending_count > 7:
             self.stop(r, "rejected", "capacity", at)
             return
         mode = self.cfg["sharing"]
