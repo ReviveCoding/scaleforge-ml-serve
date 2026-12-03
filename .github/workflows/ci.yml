@@ -32,6 +32,8 @@ jobs:
           python-version: ${{ matrix.python }}
       - name: Verify recorded results
         run: python -B scripts/verify_evidence.py
+      - name: Recount paired development and historical budgets
+        run: python -B scripts/verify_e8_followup.py
       - name: Run device-free regression suite
         run: python -B tests/preexperiment_suite.py
       - name: Check launcher locks and resource guard
@@ -54,5 +56,6 @@ jobs:
           git archive HEAD | tar -x -C "$archive_dir"
           cd "$archive_dir"
           python -B scripts/verify_evidence.py
+          python -B scripts/verify_e8_followup.py
           python -B src/e8.py freeze "$RUNNER_TEMP/zip-plan" --ram-bytes 17179869184 --vram-bytes 8589934592
           python -c 'import json, os, pathlib; path=pathlib.Path(os.environ["RUNNER_TEMP"])/"zip-plan"/"bundle.json"; assert json.loads(path.read_bytes())["head"] == os.environ["GITHUB_SHA"]'
