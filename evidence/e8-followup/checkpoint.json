@@ -1,0 +1,463 @@
+{
+  "schema": 1,
+  "release": "5d3c68b3768a47d76b941499f55bad382005c193",
+  "bundle": "de31aa4abbb94451b6e968baec3b843b",
+  "pilot_receipt": "3a9dbddec61768138935e5d8223267ea0576fc8bc90d487e76020df1823ea04b",
+  "parent_recount_sha256": "6368d200ec68885810739367ac23dbee00f5e50686a846d2e0495ac008d8aef7",
+  "historical_recount_sha256": "a9882533eee8fe4dd0af27564a5da8ef8dfcd7a51029f1ac030bf6eb723cd929",
+  "registration_sha256": "5615ad2e277b09f45c7a5cc363abb4ba238f1f593849c1ddf64ef7279b4922d9",
+  "historical": [
+    {
+      "stage": "loader-1",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "b8fff1ba8dac845a725c174ae645128ad8a2988b55a6958a45192f40aaa6cf69",
+      "release_sha256": "728e10f35579497a4c14aaec87211a6036f8418a89bc3c7bafcbf2b13a20689d"
+    },
+    {
+      "stage": "loader-2",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "6e1cd94546efc8f00e0ef764aff4e1379721f3e42d278f8ad483d368348c59f2",
+      "release_sha256": "b7b8544dfb81b4ab360d919a1dca5e158b575feb2ef69cacf65324eef01514ad"
+    },
+    {
+      "stage": "baseline",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "079af770acba887fab6cbef72b38c82fdb6ee80599f076b8b5c6f0e0295ddf8c",
+      "release_sha256": "3c35ffe4c9ae9c5e4e0e3aab9663e2ef34ac23d1778466c5dd6a3ce133b1dc5f"
+    },
+    {
+      "stage": "quality",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "8feb1ec3ad43790c85c42d95e7932803cba94e9680703bb01dc2c1458ff5cffa",
+      "release_sha256": "77e411ec0eaf4bb3922721596f1866a47bd54fa99fde7abae3b90dbd555cf737"
+    },
+    {
+      "stage": "baseline.resume2",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "4e2bf6afe6452711668733dbe9a78c0c52be1fa33f67f3f2a1901f53b49ff3e3",
+      "release_sha256": "4f9e923136d61a9bfa4cbe4bb6205cab16642640add539d87059558de9a269ab"
+    },
+    {
+      "stage": "baseline.native",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "8d49698da7a1e507de8d433b06b2d787ccfda3570d1a00c3e405d164d4c75fae",
+      "release_sha256": "c3a5cfdc93bf0c46f12308c7e4826708f469f365634030f308b3a459774ce222"
+    },
+    {
+      "stage": "quality.resume2",
+      "completed": false,
+      "return_code": -15,
+      "reason": "GPU temperature or sustained power",
+      "settlement_sha256": "25d13265222bb66422d6786d31333c1bb96225f65d624ba1c522492edb81792f",
+      "release_sha256": "fe149071af2d1df2456fa60a236045e675206385a833a7dec804609367a15589"
+    },
+    {
+      "stage": "strings-dev.cuda2",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "5aaf2453eb0c13c8b08f5329acdb57931c1f35792ef3d80a958c88c66a2e9070",
+      "release_sha256": "e28609c3013ec451fba5be8ff2d6bf86298a750d549a0c1b15aac7c90cea3829"
+    },
+    {
+      "stage": "width",
+      "completed": false,
+      "return_code": 1,
+      "reason": "Worker adapter tensor mutation under inference mode",
+      "settlement_sha256": "e033e9999894f20751c613f60b38a06b973f162c5b5e934ef50834f4f71dc2e9",
+      "release_sha256": "10832e69c642bc1af72fcd9da430bc661ef65473247ce203d11fe78f27488aa6"
+    },
+    {
+      "stage": "fields",
+      "completed": false,
+      "return_code": 1,
+      "reason": "Worker adapter tensor mutation under inference mode",
+      "settlement_sha256": "5e5df24533550ae4173d09bbb20e5d6ac7ac9e0f78bc00ec9cbe1910d584e0ba",
+      "release_sha256": "8f5b4b7f02bf3a17724e9ddf67c7fe5a77b84ab61909bc929465cfac605f2239"
+    },
+    {
+      "stage": "selection-jwb.mutable",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "75a4257dbead71540ae454f11719bb5328b5b851aa8ccadbb6ed2582f0954372",
+      "release_sha256": "a8b0433c816e83e90dcc63a034fa34aa327480e89e3e0853a1661ab30d9023ea"
+    },
+    {
+      "stage": "baseline.mutable",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "ec3cecb1904aecabc356c66f2b7affa8a081c24333f73877dbb1b4dc780ff35e",
+      "release_sha256": "f135581c878aba87775032a51c8b45247b981a7448c591edabac72640e7b4d16"
+    },
+    {
+      "stage": "quality.mutable",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "4b2994550735eedc0ea8b93e1f027237a2834b0059349c0713ad6630acabcf49",
+      "release_sha256": "06d8bcac5971896f05b1be1bed41c3a400c5191e3330602f4fe56c75201ecf15"
+    },
+    {
+      "stage": "strings-dev.mutable",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "8f399304106105bb146261a1536d809eaa2a63c3bbcff4ba30ac7efc64292802",
+      "release_sha256": "8123b22624e99e6b6d07b641cd560a99bd146cbd0a4ded6abf378d57b4dbd676"
+    },
+    {
+      "stage": "width.mutable",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "21bef579c5e25b7646a3aa61dfe76b6afc11a62350a8ba9fa09b881d4667676d",
+      "release_sha256": "c19d3cb8ec4084c40ef110a3fc0ea46f85f949448065dde4b6e087fd53888adf"
+    },
+    {
+      "stage": "fields.mutable",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "2606b560a1325795b144ba6216495974e5eaa884c65ee5ba5ea9d6180494ab2d",
+      "release_sha256": "3a83f36192bde4ab1615e6a920cfbd2b80ad67342faecef7bcb8dc4ba0088221"
+    },
+    {
+      "stage": "workers.lanes",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "2fea9442b710b032f3efb006041f0a531e77faf3d6d5a41e4323cf7714f5788b",
+      "release_sha256": "2e903e97a6b281e1d9ba57318d01c8e451cb95638e48df2983da58ccddcc081b"
+    },
+    {
+      "stage": "load.mutable",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "85843de8cdf14fa787656e209af365a51535085be0b0dd82d38beb1202893f4d",
+      "release_sha256": "ff4b19321fe3e3f09013310ab6aa9c07840cb97c0f58dc9557e4f3d73bcb6fe2"
+    },
+    {
+      "stage": "clients.mutable",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "68c2280ea96ff0e15cb36f3d68cbc6f616389bf406931910636e849c6f267abf",
+      "release_sha256": "cb6866e12770fe01622031e51b14c507247b23eaa6b5cccb1c4d798fa664b48c"
+    },
+    {
+      "stage": "width.checkpoint",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "0a0371f83f14e882cb9f00ec69fbae54ce1abbff4e1efe139a35359df8ed1499",
+      "release_sha256": "ea131b758d57ca93641f1fa2a4eae3f0329b47c44d1e413f5f32070e36e5f53b"
+    },
+    {
+      "stage": "fields.checkpoint",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "3ee2e88eae04e5dea1f5eb8c43bd51a305d57db89f7d9f1f645661ca05704c66",
+      "release_sha256": "3bf30e0006a6fdb2419216ccd5e4a728178a197121bd3ca78a6917a3d11d77fa"
+    },
+    {
+      "stage": "sharing.linked",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "835a1ac716f541d2485b73495cfd131644821e2b3e418f749afdac931c47004f",
+      "release_sha256": "a1d83255962b4052541035cef4dfeb7562464e2a1f5fb6832cd73de297d5d77a"
+    },
+    {
+      "stage": "batch.linked",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "535fac3d48427152b82615cfc0b4446a96ecf098634a08b73e286a6f2635d9c8",
+      "release_sha256": "ba8ca7607a4e1406be4c201ef80dcfad58b15f52ff5837cf5e01b3637925c220"
+    },
+    {
+      "stage": "strings-dev.checkpoint",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "5b8f7ce0fb77e045c5ca1fe73badfa35757d1709b478b9e0a57e21b8d20ad564",
+      "release_sha256": "ef76a8d9d9541d8c580b2a0cfce53888ab61673bbf4d6199118e49ef7018b1cb"
+    },
+    {
+      "stage": "quality.checkpoint",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "fd41f6c10edbd5ebe6127cb929b5853abfd8ad36ce8e8d1a06a5a50c32d9af65",
+      "release_sha256": "1e6666b3a4fd8f4979e853ad338b6038b559a713e7366706823746eca8377132"
+    },
+    {
+      "stage": "recovery.dedicated",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "bdef8b68763726bdc0405d3913d3bbd7a9185ddf9ca7512fbd99e132d41b37c2",
+      "release_sha256": "57a58859cb07991387aee7a79be45bea974fd11f0546e278de315a21cc6bce3b"
+    },
+    {
+      "stage": "select.linked",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "438553788d06cd35e1d750e16accb8850663d3b806ea78e5a4e17af568f8404a",
+      "release_sha256": "d881c79b64c758e7ae97df93ffb3491c700cd13a4a7df4df8d1618f24f21e9e5"
+    },
+    {
+      "stage": "strings-check.linked",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "7edd54b8458ef2745c5dfc1c0827ba8979eec242e387b60d5824b1833ec5e50f",
+      "release_sha256": "ea713f1501aeec78ed793651a8187c4c5d71de10d6c41a191bd4d54f3cbc569f"
+    },
+    {
+      "stage": "width.remaining",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "c0385527b2da3b13a4f46f2c98b83386505b133d95daf78f34d53d85fd2288bb",
+      "release_sha256": "c6746338f0858e9d2f1c67e9f4c4fb302dc200d23903407b5f4ed178feb97b42"
+    },
+    {
+      "stage": "sharing.remaining",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "60a0a3753fe47abaf457dea4861724dbb389c6008300dd17086a3e135fdd2373",
+      "release_sha256": "72d238eed545dc0679944df1493ca74b36448dc1d1a6d4ce9675852792ba359d"
+    },
+    {
+      "stage": "load.remaining",
+      "completed": false,
+      "return_code": -15,
+      "reason": "Windows memory reserve",
+      "settlement_sha256": "471977e51c56787e8aabcdd4cf1beded1f7fababbd687d8908068450200eccf4",
+      "release_sha256": "67931a5a320114d15feaa97bf57db0870a020efde3bd66b5db7f367b1a0df8ef"
+    },
+    {
+      "stage": "fields.remaining",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "b8711d4098b4e26914b40c7948d65f8429e40cca2b67f37bc27477d86e917daf",
+      "release_sha256": "0b25b2637ecea570209ff45bfbb4e6b6cdae95781c3c01110bac185155f29029"
+    },
+    {
+      "stage": "workers.remaining",
+      "completed": false,
+      "return_code": -15,
+      "reason": "GPU VRAM budget",
+      "settlement_sha256": "ddec2441f97ce79564b0776e2ba50d83568324b924c9fca419972cfbcc1a045d",
+      "release_sha256": "0a41f63a9c9195e7feaa3e2c422b90df3b912c172ffd53b511c3464177e68f30"
+    },
+    {
+      "stage": "clients.remaining",
+      "completed": true,
+      "return_code": 0,
+      "reason": null,
+      "settlement_sha256": "f35b560210b8f88ff15a3578d4d6ac557cfff38afb38e9291eeddceb404e82b0",
+      "release_sha256": "1744b395cd2dea7de9d9dd78f2b9cb069672192c9b73f5aa503b50a8c4917b12"
+    }
+  ],
+  "development": {
+    "width": {
+      "planned": 16,
+      "raw_historical": 0,
+      "matched": 0,
+      "reused": 0,
+      "remaining": 16,
+      "research_starts": 0,
+      "limit": 2
+    },
+    "load": {
+      "planned": 32,
+      "raw_historical": 0,
+      "matched": 0,
+      "reused": 0,
+      "remaining": 32,
+      "research_starts": 0,
+      "limit": 2
+    },
+    "sharing": {
+      "planned": 480,
+      "raw_historical": 7,
+      "matched": 6,
+      "reused": 6,
+      "remaining": 474,
+      "research_starts": 0,
+      "limit": 8
+    },
+    "workers": {
+      "planned": 16,
+      "raw_historical": 3,
+      "matched": 2,
+      "reused": 2,
+      "remaining": 14,
+      "research_starts": 0,
+      "limit": 2
+    }
+  },
+  "results": {
+    "e7": {
+      "offered": 128,
+      "guard_verify": 31,
+      "exact_scalar": 12,
+      "new": 22,
+      "lost": 3
+    },
+    "history_check": {
+      "condition_groups": 25,
+      "counts_independently_recomputed": 125,
+      "agreed": true,
+      "summary_sha256": "f05577f9720cc9caab845d8892a84f847136d43bf57f1dbfc06ab3c2670c323b"
+    },
+    "adapter_residency": {
+      "arms": {
+        "disk": {
+          "normal": 128,
+          "parity_error": 0,
+          "strict": 61,
+          "final": 71,
+          "long_final": 34,
+          "acl": 8,
+          "control_error": 0,
+          "cancel": 8
+        },
+        "host": {
+          "normal": 128,
+          "parity_error": 0,
+          "strict": 93,
+          "final": 103,
+          "long_final": 46,
+          "acl": 8,
+          "control_error": 0,
+          "cancel": 8
+        }
+      },
+      "gained": 32,
+      "lost": 0,
+      "decision": "hold_after_interruption"
+    },
+    "baseline": {
+      "guard_verify": {
+        "strict": 75,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      },
+      "scalar": {
+        "strict": 25,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      },
+      "canonical": {
+        "strict": 42,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      }
+    },
+    "batch": {
+      "full": {
+        "strict": 84,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      },
+      "chunk": {
+        "strict": 19,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      },
+      "mixed_batch": {
+        "strict": 20,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      }
+    },
+    "clients": {
+      "fixed_retry": {
+        "strict": 70,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      },
+      "backoff": {
+        "strict": 59,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      },
+      "allocation": {
+        "strict": 53,
+        "offered": 128,
+        "control_errors": 0,
+        "parity_errors": 0
+      }
+    },
+    "string_held_out": {
+      "token_errors": 0,
+      "original": 36,
+      "delimited": 64,
+      "new": 28,
+      "lost": 0,
+      "single_delta": 0,
+      "ordinary_single_delta": 0
+    },
+    "recovery_originals": 18,
+    "duplicate_deliveries": 0,
+    "development_arithmetic": {
+      "unique": 64,
+      "scratch": 13,
+      "equal_budget_direct": 10,
+      "cap": 6,
+      "eligible": [
+        "scratch"
+      ]
+    },
+    "selection_arithmetic": {
+      "unique": 32,
+      "scratch": 3,
+      "equal_budget_direct": 5,
+      "cap": 6,
+      "eligible": []
+    }
+  },
+  "receipts": {
+    "strings-check.linked": "cd485bfd9dd0f4fe765b354c167f192d96bfc43355fa84f0bbf4398cd7ded324",
+    "selection-jwb.mutable": "bf642cb7624c0d705525f0be52b730a64088254d4d5422f6704e8cc5424975df",
+    "quality.checkpoint": "e8fa5b572b80610a23569226ac878f9fc6c142a913e0cc416d87dea9f714dc5f",
+    "recovery.dedicated": "4f6dd5ba967cf2ef6d13cb127c53894704e407f20f2032e2b281acf7e4cf6344",
+    "baseline.mutable": "f729b86e63699d50f928aeb52621cf577cb2f8ac1fdf0a4660ced9b659a76761",
+    "loader-combined": "84cb3209aeeaddb83cee911d47ea83a38221f926ec81fa2cd4c9e76efd6985c3",
+    "select.linked": "b64ec1b94918e736158370ccbefb36baa234fc516d7a05014cfc5f81dee9befb",
+    "clients.remaining": "61d71fe19b4c453f806ff09521d6f3a768cf63539cd875a8baa560fc36879da1",
+    "fields.remaining": "43a4ded34f482f75a138cfa2c69f0fc3a80bfdc5f3a1fa033a962c11bf612eff",
+    "batch.linked": "44fc38c6cbe55a839f3a9ac83f5864f131b2e218b706d39a785956c7724c9550",
+    "strings-dev.checkpoint": "ec63e505efbd1d4de441772889e605c3788f5815fd563a7d450258c1bf3e1601"
+  }
+}
