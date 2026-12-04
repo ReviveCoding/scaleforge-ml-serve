@@ -156,60 +156,60 @@ def historical_samples(window, device, session):
         now = r.get("received")
         if now is None:
             now = r["offset"]
-        older = [a for a in ordered[:i] if a.get("received") is not None and a["received"] <= now]
-        queue = [
-            a
-            for a in older
-            if (a.get("terminal") is None or a["terminal"] > now)
-            and (a.get("dispatch") is None or a["dispatch"] > now)
-        ]
-        running = sorted(
-            [a for a in older if a.get("dispatch") is not None and a["dispatch"] <= now],
-            key=lambda a: a["dispatch"],
-        )
-        active = {}
-        active_job = None
-        route = None
-        for a in running if not states else ():
-            if a.get("compute", a["rid"]) != a["rid"]:
-                continue
-            if a.get("compute", a["rid"]) == a["rid"] and a["route"] != "base":
-                route = a["route"]
-            # In E8 the owner may cancel while its flight continues for another subscriber.
-            end = next(
-                (
-                    ev["at"]
-                    for ev in window["events"]
-                    if ev.get("type") == "cleanup" and ev["compute"] == a["rid"]
-                ),
-                a.get("cleanup") or a.get("terminal"),
-            )
-            if end is not None and end <= now:
-                continue
-            active_job = (a, end)
-            emitted = sum(t <= now for t in a["emit"])
-            known = [
-                e
-                for e in window["events"]
-                if e.get("rid", e.get("compute")) in (a["rid"], a.get("compute", a["rid"]))
-                and e.get("type", "step") == "step"
-                and e.get("delivered", e.get("at", float("inf"))) <= now
-            ]
-            last = max([a["dispatch"]] + [e.get("delivered", e.get("at", 0)) for e in known])
-            used = sum(e.get("prefill", 0) for e in known)
-            active = dict(
-                phase="decode" if emitted else "prefill",
-                start=last,
-                emitted=emitted,
-                remaining_prefill=max(0, (a.get("input_len") or 0) - used),
-                cap=a["cap"],
-            )
-        completed_active = active_job is not None and active_job[0]["status"] == "completed"
         if r["rid"] in states:
             queued, owner, active, route = states[r["rid"]]
             queue = [indexed[jid] for jid in queued]
             active_job = (indexed[owner], endings.get(owner, {}).get("at")) if owner else None
             completed_active = bool(owner and endings.get(owner, {}).get("completed"))
+        else:
+            older = [a for a in ordered[:i] if a.get("received") is not None and a["received"] <= now]
+            queue = [
+                a
+                for a in older
+                if (a.get("terminal") is None or a["terminal"] > now)
+                and (a.get("dispatch") is None or a["dispatch"] > now)
+            ]
+            running = () if states else sorted(
+                [a for a in older if a.get("dispatch") is not None and a["dispatch"] <= now],
+                key=lambda a: a["dispatch"],
+            )
+            active = {}
+            active_job = None
+            route = None
+            for a in running:
+                if a.get("compute", a["rid"]) != a["rid"]:
+                    continue
+                if a.get("compute", a["rid"]) == a["rid"] and a["route"] != "base":
+                    route = a["route"]
+                end = next(
+                    (
+                        ev["at"]
+                        for ev in window["events"]
+                        if ev.get("type") == "cleanup" and ev["compute"] == a["rid"]
+                    ),
+                    a.get("cleanup") or a.get("terminal"),
+                )
+                if end is not None and end <= now:
+                    continue
+                active_job = (a, end)
+                emitted = sum(t <= now for t in a["emit"])
+                known = [
+                    e
+                    for e in window["events"]
+                    if e.get("rid", e.get("compute")) in (a["rid"], a.get("compute", a["rid"]))
+                    and e.get("type", "step") == "step"
+                    and e.get("delivered", e.get("at", float("inf"))) <= now
+                ]
+                last = max([a["dispatch"]] + [e.get("delivered", e.get("at", 0)) for e in known])
+                used = sum(e.get("prefill", 0) for e in known)
+                active = dict(
+                    phase="decode" if emitted else "prefill",
+                    start=last,
+                    emitted=emitted,
+                    remaining_prefill=max(0, (a.get("input_len") or 0) - used),
+                    cap=a["cap"],
+                )
+            completed_active = active_job is not None and active_job[0]["status"] == "completed"
         f = features(r, now, queue, active, route)
         ts = r["emit"]
         terminal = r.get("terminal")
