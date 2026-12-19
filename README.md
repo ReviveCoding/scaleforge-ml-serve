@@ -21,9 +21,12 @@ git clone -b main scaleforge-ml-serve-v0.1.1.bundle scaleforge-ml-serve
 cd scaleforge-ml-serve
 ```
 
-The following checks use the Python standard library and the evidence shipped with the release.
+### Offline verification
+
+Use the current checkout for the E8 follow-up. The v0.1.1 bundle predates the device pilots. Run each verifier against the evidence from its own revision. These checks use the Python standard library.
 
 ```bash
+export HF_HUB_OFFLINE=1 OPENBLAS_NUM_THREADS=1
 python3 -B scripts/verify_evidence.py
 python3 -B scripts/verify_e8_followup.py
 python3 -B tests/preexperiment_suite.py
@@ -32,12 +35,18 @@ PYTHONPATH=src:analysis:tests python3 -B -m unittest \
   test_adapter_pilot.PilotTests.test_gpu_shell_entry_reaches_project_guard_without_model_packages
 ```
 
+### Plan a pilot
+
 To inspect the next GPU pilot, use a new bundle directory. Planning computes the cells and prerequisites without opening a model or starting a worker.
 
 ```bash
 python3 -B src/e8.py freeze ./runs/plan-01 --ram-bytes 17179869184 --vram-bytes 8589934592
 python3 -B src/e8.py plan E8.1 --action pilot --bundle ./runs/plan-01
 ```
+
+### Device replay
+
+For a live workload, restore the G2 runtime, the device interpreter and offline packages using the [device setup instructions](docs/reproduction.md#reconstruct-a-device-workload). The [E8 report](docs/technical-report.md) distinguishes completed measurements from interruptions. A saved plan alone contains no timing measurements.
 
 ## Repository guide
 
